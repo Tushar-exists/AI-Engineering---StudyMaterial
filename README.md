@@ -28,6 +28,10 @@
 | 8 | Security and guardrails: prompt injection, OWASP LLM Top 10 | Coming |
 | 9 | AI system design: worked designs with latency and cost budgets | Coming |
 
+## Practice
+
+SQL queries, one file per question: [sql/](sql/README.md)
+
 ## Format of every note
 ```
 ## <question an interviewer would ask>
