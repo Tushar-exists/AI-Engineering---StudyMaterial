@@ -15,6 +15,10 @@ Queries I solved myself, added on the day I solved them. MySQL 8.
 | Date | Question | Pattern | Query |
 |---|---|---|---|
 
+## To solve
+
+[Practice questions and sample data](practice/README.md)
+
 ## Notes
 
 - [Why `WHERE COUNT(*) > 2` fails](notes/where-vs-having.md)
